@@ -1,0 +1,668 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chellu Nagendra Vara Prasad | Portfolio</title>
+
+  <!-- SEO Meta Tags -->
+  <meta name="description"
+    content="AI & Machine Learning Engineer, Java Developer, and Full Stack Learner. Explore my projects, skills, certifications, and professional background.">
+  <meta name="keywords"
+    content="Chellu Nagendra Vara Prasad, AI Engineer, Machine Learning Engineer, Java Developer, Full Stack Developer, Kalasalingam University, Portfolio">
+  <meta name="author" content="Chellu Nagendra Vara Prasad">
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Chellu Nagendra Vara Prasad | Portfolio">
+  <meta property="og:description"
+    content="Portfolio of Chellu Nagendra Vara Prasad - AI & ML Engineer and Java Developer.">
+  <meta property="og:image" content="./assets/profile.png">
+
+  <!-- Twitter -->
+  <meta property="twitter:card" content="summary_large_image">
+  <meta property="twitter:title" content="Chellu Nagendra Vara Prasad | Portfolio">
+  <meta property="twitter:description"
+    content="Portfolio of Chellu Nagendra Vara Prasad - AI & ML Engineer and Java Developer.">
+  <meta property="twitter:image" content="./assets/profile.png">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- AOS CSS -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+  <!-- CSS Link -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- EmailJS SDK -->
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+  <script type="text/javascript">
+    (function () {
+      emailjs.init({ publicKey: "YOUR_EMAILJS_PUBLIC_KEY" });
+    })();
+  </script>
+</head>
+
+<body>
+
+  <!-- Skip to content link for accessibility -->
+  <a href="#main-content" class="skip-link">Skip to Content</a>
+
+  <!-- Scroll Progress Indicator -->
+  <div id="scroll-progress-container" class="scroll-progress-container" aria-hidden="true">
+    <div id="scroll-progress" class="scroll-progress"></div>
+  </div>
+
+  <!-- Header & Navigation -->
+  <header id="header" class="main-header">
+    <div class="nav-container">
+      <a href="#home" class="logo-text">
+        <span class="logo-accent">&lt;</span> Chellu Nagendra <span class="logo-accent">/&gt;</span>
+      </a>
+
+      <!-- Desktop Nav -->
+      <nav class="desktop-nav" aria-label="Main Navigation">
+        <ul>
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#experience" class="nav-link">Experience</a></li>
+          <li><a href="#resume" class="nav-link">Resume</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <!-- Utility Actions -->
+      <div class="nav-actions">
+        <button id="theme-toggle" class="theme-toggle-btn" aria-label="Toggle dark/light theme" title="Toggle Theme">
+          <svg class="sun-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path></svg>
+          <svg class="moon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path></svg>
+        </button>
+        <button id="mobile-menu-btn" class="mobile-menu-btn" aria-expanded="false" aria-controls="mobile-nav" aria-label="Toggle Navigation Menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="menu-icon-svg">
+            <line x1="4" y1="12" x2="20" y2="12" class="line-mid"></line>
+            <line x1="4" y1="6" x2="20" y2="6" class="line-top"></line>
+            <line x1="4" y1="18" x2="20" y2="18" class="line-bot"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Nav Overlay -->
+    <nav id="mobile-nav" class="mobile-nav-menu" aria-label="Mobile Navigation">
+      <ul>
+        <li><a href="#home" class="mobile-nav-link">Home</a></li>
+        <li><a href="#about" class="mobile-nav-link">About</a></li>
+        <li><a href="#skills" class="mobile-nav-link">Skills</a></li>
+        <li><a href="#projects" class="mobile-nav-link">Projects</a></li>
+        <li><a href="#experience" class="mobile-nav-link">Experience</a></li>
+        <li><a href="#resume" class="mobile-nav-link">Resume</a></li>
+        <li><a href="#contact" class="mobile-nav-link">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Main Content Area -->
+  <main id="main-content">
+
+    <!-- ============================================================
+         SECTION 1: HOME (HERO)
+         ============================================================ -->
+    <section id="home" class="hero-section text-light bg-dark">
+      <!-- Background glowing orbs for premium ambient lighting -->
+      <div class="hero-bg-orbs" aria-hidden="true">
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+        <div class="orb orb-3"></div>
+      </div>
+
+      <div class="hero-container container">
+        <div class="hero-content">
+          <div class="hero-tag animate-fade-in">Hi, I am</div>
+          <h1 class="hero-title animate-slide-up"><span class="gradient-text">Chellu Nagendra Vara Prasad</span></h1>
+
+          <div class="hero-subtitle animate-slide-up-delayed">
+            <span class="text-accent gradient-text-alt" id="typing-text">AI & Machine Learning Engineer</span><span class="typing-cursor" aria-hidden="true">|</span>
+          </div>
+
+          <p class="hero-description animate-fade-in-delayed">
+            Passionate B.Tech student in Computer Science & Engineering (AIML) at Kalasalingam University. Bridging
+            theoretical intelligence with robust application development.
+          </p>
+
+          <div class="hero-ctas animate-fade-in-delayed">
+            <a href="./assets/resume.pdf" download="Chellu_Nagendra_Resume.pdf" class="btn btn-primary">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="btn-icon"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"></path></svg>
+              Download Resume
+            </a>
+            <a href="#contact" class="btn btn-outline">Contact Me</a>
+          </div>
+
+          <!-- Social Links -->
+          <div class="hero-socials animate-fade-in-delayed">
+            <a href="https://linkedin.com/in/nagendra-chellu" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="LinkedIn Account">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+            </a>
+            <a href="https://github.com/nagendra2726" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="GitHub Profile">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path></svg>
+            </a>
+            <a href="https://leetcode.com" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="LeetCode Profile">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13.483 0a1.374 1.374 0 0 0-.961.411L7.11 5.823a1.37 1.37 0 0 0-.012 1.937 1.37 1.37 0 0 0 1.937.012l5.412-5.412 8.136 8.136a1.37 1.37 0 0 0 1.937-.012 1.37 1.37 0 0 0 .012-1.937L14.444.411A1.374 1.374 0 0 0 13.483 0z" fill="currentColor"></path><path d="M2.243 8.107a1.37 1.37 0 0 0-1.937.012 1.37 1.37 0 0 0-.012 1.937l5.412 5.412-2.203 2.203a1.37 1.37 0 0 0 1.937.012 1.37 1.37 0 0 0 .012-1.937l2.203-2.203 2.451 2.451a1.37 1.37 0 0 0 1.937-.012 1.37 1.37 0 0 0 .012-1.937L9.655 11.59l2.766-2.766a1.37 1.37 0 0 0-1.937-.012 1.37 1.37 0 0 0-.012 1.937L7.697 13.52 2.243 8.107z" fill="currentColor"></path></svg>
+            </a>
+            <a href="mailto:nagendrachellu7@gmail.com" class="social-icon-btn" aria-label="Send Email">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"></rect><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-image-container animate-fade-in">
+          <div class="profile-glow-ring"></div>
+          <div class="image-wrapper floating-animation">
+            <img src="./assets/profile.png" alt="Chellu Nagendra Vara Prasad" class="profile-img">
+          </div>
+        </div>
+      </div>
+
+      <!-- Scroll indicator hint -->
+      <a href="#about" class="scroll-hint" aria-label="Go to About Section">
+        <svg class="scroll-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <polyline points="6 9 12 15 18 9"></polyline>
+        </svg>
+      </a>
+    </section>
+
+    <!-- ============================================================
+         SECTION 2: ABOUT
+         ============================================================ -->
+    <section id="about" class="about-section py-20 section-divider">
+      <div class="container">
+        <div class="section-title-wrap text-center">
+          <span class="section-subtitle">Introduction</span>
+          <h2 class="section-title">About Me</h2>
+          <div class="title-underline"></div>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-text-content">
+            <p class="lead-text">
+              Hello! I'm <strong class="text-accent-main">Chellu Nagendra Vara Prasad</strong>, a driven Computer
+              Science and Engineering student at Kalasalingam University with a deep focus on Artificial Intelligence
+              and Machine Learning.
+            </p>
+            <p class="body-text">
+              My engineering journey centers around building intelligent software architectures that solve complex
+              computational challenges. In my development work, I thrive on writing clean backend logic in Java and
+              Spring Boot, creating modular full-stack projects, and designing datasets for predictive AI model
+              architectures.
+            </p>
+            <p class="body-text">
+              I am highly enthusiastic about collaborative coding, optimization, and continuous learning. When I'm not
+              training ML models, you'll find me solving challenging coding algorithms or implementing microservices.
+            </p>
+
+            <div class="metrics-grid">
+              <div class="metric-card" data-aos="fade-up">
+                <span class="metric-num" data-val="6">0</span><span class="metric-plus">+</span>
+                <span class="metric-label">Completed Projects</span>
+              </div>
+              <div class="metric-card" data-aos="fade-up" data-aos-delay="100">
+                <span class="metric-num" data-val="250">0</span><span class="metric-plus">+</span>
+                <span class="metric-label">LeetCode Solved</span>
+              </div>
+              <div class="metric-card" data-aos="fade-up" data-aos-delay="200">
+                <span class="metric-num" data-val="4">0</span><span class="metric-plus">+</span>
+                <span class="metric-label">Certifications</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-focus-cards">
+            <div class="focus-card" data-aos="fade-left" data-aos-delay="100">
+              <div class="focus-icon-wrap">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 7 12 12 22 7 12 2"></polygon><polyline points="2 17 12 22 22 17"></polyline><polyline points="2 12 12 17 22 12"></polyline></svg>
+              </div>
+              <h3 class="focus-title">Software Development</h3>
+              <ul class="focus-list">
+                <li>Robust REST APIs with Java &amp; Spring Boot</li>
+                <li>Responsive, modular frontend systems</li>
+                <li>Relational database designs (SQL, Postgres)</li>
+              </ul>
+            </div>
+            <div class="focus-card" data-aos="fade-left" data-aos-delay="200">
+              <div class="focus-icon-wrap">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path><polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline><line x1="12" y1="22.08" x2="12" y2="12"></line></svg>
+              </div>
+              <h3 class="focus-title">AI &amp; Machine Learning</h3>
+              <ul class="focus-list">
+                <li>Model training (Regression, Classification)</li>
+                <li>Deep Learning &amp; Computer Vision</li>
+                <li>Data analysis &amp; predictive modeling</li>
+              </ul>
+            </div>
+            <div class="focus-card" data-aos="fade-left" data-aos-delay="300">
+              <div class="focus-icon-wrap">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18.06 7.06 16.3 8.82A7 7 0 1 1 9.88 9.88l-1.96-1.96A9 9 0 1 0 18.06 7.06Z"></path><path d="M19 2v4h-4"></path><path d="m14 7 5-5"></path></svg>
+              </div>
+              <h3 class="focus-title">Problem Solving</h3>
+              <ul class="focus-list">
+                <li>Data Structures &amp; Algorithms in Java</li>
+                <li>Optimization of time &amp; space complexities</li>
+                <li>Active LeetCode solver (250+ Solved)</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SECTION 3: SKILLS
+         ============================================================ -->
+    <section id="skills" class="skills-section py-20 bg-dark text-light">
+      <div class="container">
+        <div class="section-title-wrap text-center">
+          <span class="section-subtitle">Proficiencies</span>
+          <h2 class="section-title">My Skills</h2>
+          <div class="title-underline"></div>
+        </div>
+        <div class="skills-logo-grid" id="skills-logo-grid">
+          <div class="skill-logo-card" data-aos="zoom-in" data-aos-delay="50"><div class="skill-logo-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="Java" loading="lazy"></div><span class="skill-logo-name">Java</span></div>
+          <div class="skill-logo-card" data-aos="zoom-in" data-aos-delay="100"><div class="skill-logo-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python" loading="lazy"></div><span class="skill-logo-name">Python</span></div>
+          <div class="skill-logo-card" data-aos="zoom-in" data-aos-delay="150"><div class="skill-logo-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="SQL" loading="lazy"></div><span class="skill-logo-name">SQL / MySQL</span></div>
+          <div class="skill-logo-card" data-aos="zoom-in" data-aos-delay="200"><div class="skill-logo-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML5" loading="lazy"></div><span class="skill-logo-name">HTML5</span></div>
+          <div class="skill-logo-card" data-aos="zoom-in" data-aos-delay="250"><div class="skill-logo-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS3" loading="lazy"></div><span class="skill-logo-name">CSS3</span></div>
+          <div class="skill-logo-card" data-aos="zoom-in" data-aos-delay="300"><div class="skill-logo-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript" loading="lazy"></div><span class="skill-logo-name">JavaScript</span></div>
+          <div class="skill-logo-card" data-aos="zoom-in" data-aos-delay="350"><div class="skill-logo-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" alt="Spring Boot" loading="lazy"></div><span class="skill-logo-name">Spring Boot</span></div>
+          <div class="skill-logo-card" data-aos="zoom-in" data-aos-delay="400"><div class="skill-logo-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React" loading="lazy"></div><span class="skill-logo-name">React</span></div>
+          <div class="skill-logo-card" data-aos="zoom-in" data-aos-delay="450"><div class="skill-logo-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flask/flask-original.svg" alt="Flask" loading="lazy"></div><span class="skill-logo-name">Flask</span></div>
+          <div class="skill-logo-card" data-aos="zoom-in" data-aos-delay="500"><div class="skill-logo-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tensorflow/tensorflow-original.svg" alt="TensorFlow" loading="lazy"></div><span class="skill-logo-name">TensorFlow</span></div>
+          <div class="skill-logo-card" data-aos="zoom-in" data-aos-delay="550"><div class="skill-logo-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" alt="NumPy" loading="lazy"></div><span class="skill-logo-name">NumPy</span></div>
+          <div class="skill-logo-card" data-aos="zoom-in" data-aos-delay="600"><div class="skill-logo-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" alt="Pandas" loading="lazy"></div><span class="skill-logo-name">Pandas</span></div>
+          <div class="skill-logo-card" data-aos="zoom-in" data-aos-delay="650"><div class="skill-logo-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/opencv/opencv-original.svg" alt="OpenCV" loading="lazy"></div><span class="skill-logo-name">OpenCV</span></div>
+          <div class="skill-logo-card" data-aos="zoom-in" data-aos-delay="700"><div class="skill-logo-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git" loading="lazy"></div><span class="skill-logo-name">Git</span></div>
+          <div class="skill-logo-card" data-aos="zoom-in" data-aos-delay="750"><div class="skill-logo-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="GitHub" loading="lazy"></div><span class="skill-logo-name">GitHub</span></div>
+          <div class="skill-logo-card" data-aos="zoom-in" data-aos-delay="800"><div class="skill-logo-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" alt="VS Code" loading="lazy"></div><span class="skill-logo-name">VS Code</span></div>
+          <div class="skill-logo-card" data-aos="zoom-in" data-aos-delay="850"><div class="skill-logo-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" loading="lazy"></div><span class="skill-logo-name">PostgreSQL</span></div>
+          <div class="skill-logo-card" data-aos="zoom-in" data-aos-delay="900"><div class="skill-logo-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" alt="Docker" loading="lazy"></div><span class="skill-logo-name">Docker</span></div>
+          <div class="skill-logo-card" data-aos="zoom-in" data-aos-delay="950"><div class="skill-logo-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" alt="Linux" loading="lazy"></div><span class="skill-logo-name">Linux</span></div>
+          <div class="skill-logo-card" data-aos="zoom-in" data-aos-delay="1000"><div class="skill-logo-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" alt="TypeScript" loading="lazy"></div><span class="skill-logo-name">TypeScript</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SECTION 4: PROJECTS
+         ============================================================ -->
+    <section id="projects" class="projects-section py-20 section-divider">
+      <div class="container">
+        <div class="section-title-wrap text-center">
+          <span class="section-subtitle">Portfolio</span>
+          <h2 class="section-title">Selected Projects</h2>
+          <div class="title-underline"></div>
+        </div>
+        <div class="project-filter-wrap">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="java">Java</button>
+          <button class="filter-btn" data-filter="ai-ml">AI / ML</button>
+          <button class="filter-btn" data-filter="web">Web</button>
+        </div>
+        <div class="projects-grid" id="projects-grid">
+          <!-- Project 1 -->
+          <div class="project-card" data-aos="fade-up" data-aos-delay="100" data-category="ai-ml">
+            <div class="project-image-wrap">
+              <img src="./assets/project1.png" alt="Shoplifting Detection System" class="project-img-thumb">
+              <div class="project-overlay"><button class="btn btn-primary btn-sm view-details-btn" data-project="shoplifting">Quick View</button></div>
+            </div>
+            <div class="project-info">
+              <span class="project-category-tag">Deep Learning / Computer Vision</span>
+              <h3 class="project-card-title">Real-Time Shoplifting Detection System</h3>
+              <p class="project-card-desc">AI-powered CCTV-based theft detection using Deep Learning. Identifies suspicious behavior and triggers instant email alerts with captured evidence frames.</p>
+              <div class="project-tech-badges"><span>Python</span><span>Deep Learning</span><span>Computer Vision</span><span>OpenCV</span></div>
+              <div class="project-card-links">
+                <a href="https://github.com/nagendra2726" target="_blank" rel="noopener noreferrer" class="card-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path></svg> GitHub</a>
+                <a href="#" class="card-link live-link view-details-btn" data-project="shoplifting"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14 21 3"></path></svg> Details</a>
+              </div>
+            </div>
+          </div>
+          <!-- Project 2 -->
+          <div class="project-card" data-aos="fade-up" data-aos-delay="150" data-category="ai-ml">
+            <div class="project-image-wrap">
+              <img src="./assets/project2.png" alt="Virtual AI Classboard" class="project-img-thumb">
+              <div class="project-overlay"><button class="btn btn-primary btn-sm view-details-btn" data-project="airwrite">Quick View</button></div>
+            </div>
+            <div class="project-info">
+              <span class="project-category-tag">Python / OpenCV / MediaPipe</span>
+              <h3 class="project-card-title">Virtual AI Classboard Using Finger Gestures</h3>
+              <p class="project-card-desc">Real-time virtual whiteboard controlled entirely by hand gestures. Finger tracking via MediaPipe enables touchless drawing and interactive learning experiences.</p>
+              <div class="project-tech-badges"><span>Python</span><span>OpenCV</span><span>MediaPipe</span><span>Computer Vision</span></div>
+              <div class="project-card-links">
+                <a href="https://github.com/nagendra2726/Virtual-AI-ClassBoard-Worked-With-Finger-Gestures" target="_blank" rel="noopener noreferrer" class="card-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path></svg> GitHub</a>
+                <a href="#" class="card-link live-link view-details-btn" data-project="airwrite"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14 21 3"></path></svg> Details</a>
+              </div>
+            </div>
+          </div>
+          <!-- Project 3 -->
+          <div class="project-card" data-aos="fade-up" data-aos-delay="200" data-category="java">
+            <div class="project-image-wrap">
+              <img src="./assets/project3.png" alt="Banking System" class="project-img-thumb">
+              <div class="project-overlay"><button class="btn btn-primary btn-sm view-details-btn" data-project="banking">Quick View</button></div>
+            </div>
+            <div class="project-info">
+              <span class="project-category-tag">Java / Java Swing</span>
+              <h3 class="project-card-title">Banking System</h3>
+              <p class="project-card-desc">Desktop banking application for account management. Supports deposit, withdrawal, and balance enquiry with a clean Java Swing GUI built using OOP principles.</p>
+              <div class="project-tech-badges"><span>Java</span><span>Java Swing</span><span>OOP</span><span>DBMS</span></div>
+              <div class="project-card-links">
+                <a href="https://github.com/nagendra2726" target="_blank" rel="noopener noreferrer" class="card-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path></svg> GitHub</a>
+                <a href="#" class="card-link live-link view-details-btn" data-project="banking"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14 21 3"></path></svg> Details</a>
+              </div>
+            </div>
+          </div>
+          <!-- Project 4 -->
+          <div class="project-card" data-aos="fade-up" data-aos-delay="250" data-category="java web">
+            <div class="project-image-wrap">
+              <img src="./assets/project4.png" alt="AI Retail Management Platform" class="project-img-thumb">
+              <div class="project-overlay"><button class="btn btn-primary btn-sm view-details-btn" data-project="retail">Quick View</button></div>
+            </div>
+            <div class="project-info">
+              <span class="project-category-tag">Java / Spring Boot / React</span>
+              <h3 class="project-card-title">AI-Driven Enterprise Retail Management</h3>
+              <p class="project-card-desc">Enterprise retail platform with Spring Boot and React. Features JWT authentication, role-based access, product management, and billing system.</p>
+              <div class="project-tech-badges"><span>Java</span><span>Spring Boot</span><span>React</span><span>MySQL</span></div>
+              <div class="project-card-links">
+                <a href="https://github.com/nagendra2726/AI-Driven-Enterprise-Retail-Management-Platform" target="_blank" rel="noopener noreferrer" class="card-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path></svg> GitHub</a>
+                <a href="#" class="card-link live-link view-details-btn" data-project="retail"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14 21 3"></path></svg> Details</a>
+              </div>
+            </div>
+          </div>
+          <!-- Project 5 -->
+          <div class="project-card" data-aos="fade-up" data-aos-delay="300" data-category="ai-ml web">
+            <div class="project-image-wrap">
+              <img src="./assets/project1.png" alt="Milk Adulteration Detection" class="project-img-thumb">
+              <div class="project-overlay"><button class="btn btn-primary btn-sm view-details-btn" data-project="milk">Quick View</button></div>
+            </div>
+            <div class="project-info">
+              <span class="project-category-tag">Python / Flask / ML</span>
+              <h3 class="project-card-title">AI-Based Milk Adulteration Detection</h3>
+              <p class="project-card-desc">ML-based milk quality detection system analyzing pH, fat, density and conductivity values to accurately identify adulteration using Python and Flask.</p>
+              <div class="project-tech-badges"><span>Python</span><span>Flask</span><span>Machine Learning</span><span>HTML/CSS/JS</span></div>
+              <div class="project-card-links">
+                <a href="https://github.com/nagendra2726/AI-Based-Milk-Adulteration-Detection-System-Using-Machine-Learning" target="_blank" rel="noopener noreferrer" class="card-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path></svg> GitHub</a>
+                <a href="#" class="card-link live-link view-details-btn" data-project="milk"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14 21 3"></path></svg> Details</a>
+              </div>
+            </div>
+          </div>
+          <!-- Project 6 -->
+          <div class="project-card" data-aos="fade-up" data-aos-delay="350" data-category="web">
+            <div class="project-image-wrap">
+              <img src="./assets/project2.png" alt="Intelligent Scheme Finder" class="project-img-thumb">
+              <div class="project-overlay"><button class="btn btn-primary btn-sm view-details-btn" data-project="scheme">Quick View</button></div>
+            </div>
+            <div class="project-info">
+              <span class="project-category-tag">TypeScript / Web App</span>
+              <h3 class="project-card-title">Intelligent Scheme Finder</h3>
+              <p class="project-card-desc">Smart web platform helping users find government schemes based on age, income, and category. Provides personalized results, scheme benefits, and application guidance.</p>
+              <div class="project-tech-badges"><span>TypeScript</span><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+              <div class="project-card-links">
+                <a href="https://github.com/nagendra2726/Intellgent-Scheme-Finder" target="_blank" rel="noopener noreferrer" class="card-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path></svg> GitHub</a>
+                <a href="#" class="card-link live-link view-details-btn" data-project="scheme"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14 21 3"></path></svg> Details</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project Modal -->
+      <div id="project-modal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="modal-title" style="display: none;">
+        <div class="modal-card">
+          <button class="modal-close-btn" aria-label="Close modal">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+          </button>
+          <div class="modal-body-content"><!-- Rendered dynamically via script.js --></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SECTION 5: EXPERIENCE / TIMELINE
+         ============================================================ -->
+    <section id="experience" class="experience-section py-20 bg-dark text-light">
+      <div class="container">
+        <div class="section-title-wrap text-center">
+          <span class="section-subtitle">Education</span>
+          <h2 class="section-title">Timeline</h2>
+          <div class="title-underline"></div>
+        </div>
+        <div class="timeline-container">
+          <div class="timeline-track"></div>
+          <div class="timeline-items">
+            <div class="timeline-item" data-aos="fade-right">
+              <div class="timeline-dot"></div>
+              <div class="timeline-date">2023 – 2027 (Pursuing)</div>
+              <h4 class="timeline-title">B.Tech – Computer Science &amp; Engineering</h4>
+              <p class="timeline-org">Kalasalingam Academy Of Research And Education</p>
+              <p class="timeline-desc">Focused on AI/ML, data structures, database management, and Object-Oriented Programming (Java). Building strong foundations in software development and AI-driven solutions.</p>
+            </div>
+            <div class="timeline-item" data-aos="fade-right" data-aos-delay="150">
+              <div class="timeline-dot"></div>
+              <div class="timeline-date">2021 – 2023 (Completed)</div>
+              <h4 class="timeline-title">Intermediate – MPC</h4>
+              <p class="timeline-org">Sri Saraswathi IIT and NEET Academy</p>
+              <p class="timeline-desc">Completed intermediate education with Mathematics, Physics, and Chemistry. Developed strong analytical and problem-solving skills.</p>
+            </div>
+            <div class="timeline-item" data-aos="fade-right" data-aos-delay="300">
+              <div class="timeline-dot"></div>
+              <div class="timeline-date">2021 (Completed)</div>
+              <h4 class="timeline-title">SSC – Secondary School Certificate</h4>
+              <p class="timeline-org">PRKR Gowthami High School</p>
+              <p class="timeline-desc">Completed secondary schooling with distinction. Built a foundational base in core sciences and mathematics.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SECTION 6: RESUME
+         ============================================================ -->
+    <section id="resume" class="resume-section py-20 section-divider">
+      <div class="container">
+        <div class="section-title-wrap text-center">
+          <span class="section-subtitle">Qualifications</span>
+          <h2 class="section-title">Resume &amp; Certifications</h2>
+          <div class="title-underline"></div>
+        </div>
+        <div class="resume-actions text-center" style="margin-bottom: 40px;">
+          <a href="./assets/resume.pdf" download="Chellu_Nagendra_Resume.pdf" class="btn btn-primary">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="btn-icon"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"></path></svg>
+            Download PDF Resume
+          </a>
+        </div>
+        <div class="resume-layout">
+          <div class="resume-left">
+            <div class="resume-header">
+              <h2 class="resume-name">Chellu Nagendra Vara Prasad</h2>
+              <p class="resume-tagline">AI &amp; Machine Learning Engineer | Java Developer | Full Stack Learner</p>
+              <div class="resume-contact-info">
+                <span>📍 Andhra Pradesh, India</span> <span>•</span>
+                <span>📞 +91-8125661060</span> <span>•</span>
+                <span>✉️ nagendrachellu7@gmail.com</span> <span>•</span>
+                <span>🔗 linkedin.com/in/nagendra-chellu</span> <span>•</span>
+                <span>💻 github.com/nagendra2726</span>
+              </div>
+            </div>
+            <div class="resume-section-block">
+              <h3 class="resume-sec-title">Education</h3>
+              <div class="resume-item"><div class="resume-item-header"><strong class="resume-item-title">B.Tech – Computer Science &amp; Engineering</strong><span class="resume-item-date">2023 – 2027</span></div><p class="resume-item-org">Kalasalingam Academy Of Research And Education &nbsp;|&nbsp; Pursuing</p><p class="resume-item-desc">Relevant Coursework: AI/ML, Neural Networks, Data Structures, OOP (Java), DBMS, Operating Systems.</p></div>
+              <div class="resume-item"><div class="resume-item-header"><strong class="resume-item-title">Intermediate – Sri Saraswathi IIT &amp; NEET Academy</strong><span class="resume-item-date">2021 – 2023</span></div><p class="resume-item-org">Completed</p></div>
+              <div class="resume-item"><div class="resume-item-header"><strong class="resume-item-title">SSC – PRKR Gowthami High School</strong><span class="resume-item-date">2021</span></div><p class="resume-item-org">Completed</p></div>
+            </div>
+            <div class="resume-section-block">
+              <h3 class="resume-sec-title">Projects</h3>
+              <div class="resume-item"><div class="resume-item-header"><strong class="resume-item-title">Real-Time Shoplifting Detection System</strong><span class="resume-item-date">2025 – 2026</span></div><p class="resume-item-desc">Deep Learning, Machine Learning, Python, Computer Vision — AI-powered theft detection using CCTV footage with instant email alerts.</p></div>
+              <div class="resume-item"><div class="resume-item-header"><strong class="resume-item-title">Virtual AI Classboard Using Finger Gestures</strong><span class="resume-item-date">Python, OpenCV, MediaPipe</span></div><p class="resume-item-desc">Real-time virtual whiteboard controlled via hand gestures. Implemented finger tracking, gesture recognition, and touchless drawing.</p></div>
+              <div class="resume-item"><div class="resume-item-header"><strong class="resume-item-title">Banking System</strong><span class="resume-item-date">Java, Java Swing</span></div><p class="resume-item-desc">Desktop banking app for account management with deposit, withdrawal, balance enquiry, and a GUI built on OOP principles.</p></div>
+            </div>
+          </div>
+          <div class="resume-right">
+            <div class="resume-section-block">
+              <h3 class="resume-sec-title">Technical Skills</h3>
+              <div class="resume-skills-group"><strong>Programming:</strong> Java, Python, SQL</div>
+              <div class="resume-skills-group"><strong>Web Technologies:</strong> HTML, CSS, JavaScript</div>
+              <div class="resume-skills-group"><strong>AI &amp; ML:</strong> Machine Learning, Deep Learning, Computer Vision</div>
+              <div class="resume-skills-group"><strong>Libraries:</strong> NumPy, Pandas, OpenCV, MediaPipe</div>
+              <div class="resume-skills-group"><strong>Developer Tools:</strong> Git, GitHub, VS Code</div>
+              <div class="resume-skills-group"><strong>Core CS:</strong> Data Structures, OOP, DBMS</div>
+            </div>
+            <div class="resume-section-block">
+              <h3 class="resume-sec-title">Certifications</h3>
+              <ul class="resume-certs-list">
+                <li><strong>GenAI Powered Data Analytics Job Simulation</strong> – Tata Group (Forage)</li>
+                <li><strong>AI-Machine Learning Engineer Certificate Course</strong> – Reliance Foundation Skilling Academy</li>
+                <li><strong>Claude Code in Action</strong> – Anthropic</li>
+                <li><strong>Microsoft Learn Achievements</strong> – Microsoft</li>
+              </ul>
+            </div>
+            <div class="resume-section-block">
+              <h3 class="resume-sec-title">Achievements</h3>
+              <ul class="resume-achieve-list">
+                <li>Solving DSA problems on LeetCode continuously</li>
+                <li>Participated in hackathons, coding competitions &amp; technical workshops</li>
+                <li>Completed GenAI Data Analytics Simulation – Tata Group (Forage)</li>
+                <li>Developed projects in AI, ML, Computer Vision &amp; Java</li>
+              </ul>
+            </div>
+            <div class="resume-section-block">
+              <h3 class="resume-sec-title">Languages</h3>
+              <ul class="resume-achieve-list"><li>Telugu &nbsp;|&nbsp; English &nbsp;|&nbsp; Hindi</li></ul>
+            </div>
+          </div>
+        </div>
+        <!-- Certificate Cards -->
+        <div class="certs-list" style="margin-top: 60px;">
+          <div class="cert-card"><a href="./assets/Tata Certificate.pdf" target="_blank" rel="noopener noreferrer" style="display:block;text-decoration:none;color:inherit;"><div class="cert-thumb-wrap"><img src="./assets/certificate.png" alt="GenAI Data Analytics Certificate" class="cert-thumb"><div class="cert-hover-overlay"><span class="zoom-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14 21 3"></path></svg></span></div></div><div class="cert-info"><h4 class="cert-name">GenAI Powered Data Analytics</h4><p class="cert-issuer">Tata Group – Forage</p><span class="btn-text view-cert-btn">View PDF Credentials</span></div></a></div>
+          <div class="cert-card"><a href="./assets/course_certificate.pdf" target="_blank" rel="noopener noreferrer" style="display:block;text-decoration:none;color:inherit;"><div class="cert-thumb-wrap"><img src="./assets/certificate.png" alt="AI-Machine Learning Engineer" class="cert-thumb"><div class="cert-hover-overlay"><span class="zoom-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14 21 3"></path></svg></span></div></div><div class="cert-info"><h4 class="cert-name">AI-Machine Learning Engineer</h4><p class="cert-issuer">Reliance Foundation Skilling Academy</p><span class="btn-text view-cert-btn">View PDF Credentials</span></div></a></div>
+          <div class="cert-card"><a href="./assets/certificate-wnr74gpxp2c3-1781191009.pdf" target="_blank" rel="noopener noreferrer" style="display:block;text-decoration:none;color:inherit;"><div class="cert-thumb-wrap"><img src="./assets/certificate.png" alt="Claude Code in Action" class="cert-thumb"><div class="cert-hover-overlay"><span class="zoom-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14 21 3"></path></svg></span></div></div><div class="cert-info"><h4 class="cert-name">Claude Code in Action</h4><p class="cert-issuer">Anthropic</p><span class="btn-text view-cert-btn">View PDF Credentials</span></div></a></div>
+          <div class="cert-card"><a href="./assets/Achievements - nagendra-1618 _ Microsoft Learn.pdf" target="_blank" rel="noopener noreferrer" style="display:block;text-decoration:none;color:inherit;"><div class="cert-thumb-wrap"><img src="./assets/certificate.png" alt="Microsoft Learn Achievements" class="cert-thumb"><div class="cert-hover-overlay"><span class="zoom-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14 21 3"></path></svg></span></div></div><div class="cert-info"><h4 class="cert-name">Microsoft Learn Achievements</h4><p class="cert-issuer">Microsoft</p><span class="btn-text view-cert-btn">View PDF Credentials</span></div></a></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SECTION 7: CONTACT
+         ============================================================ -->
+    <section id="contact" class="contact-section py-20 bg-dark text-light">
+      <div class="container">
+        <div class="section-title-wrap text-center">
+          <span class="section-subtitle">Get In Touch</span>
+          <h2 class="section-title">Contact Me</h2>
+          <div class="title-underline"></div>
+        </div>
+        <div class="contact-grid">
+          <div class="contact-info">
+            <h3 class="contact-info-title">Let's Connect</h3>
+            <p class="contact-desc">I am currently open for full-time roles, freelance projects, and research collaborations. Feel free to reach out using the form or via my direct contact links.</p>
+            <div class="contact-methods">
+              <div class="contact-method-card" data-aos="fade-up">
+                <div class="cm-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg></div>
+                <div class="cm-text"><span class="cm-label">Email</span><a href="mailto:nagendrachellu7@gmail.com" class="cm-value">nagendrachellu7@gmail.com</a></div>
+              </div>
+              <div class="contact-method-card" data-aos="fade-up" data-aos-delay="100">
+                <div class="cm-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg></div>
+                <div class="cm-text"><span class="cm-label">Phone</span><a href="tel:+918125661060" class="cm-value">+91-8125661060</a></div>
+              </div>
+              <div class="contact-method-card" data-aos="fade-up" data-aos-delay="200">
+                <div class="cm-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg></div>
+                <div class="cm-text"><span class="cm-label">Location</span><span class="cm-value">Andhra Pradesh, India</span></div>
+              </div>
+            </div>
+          </div>
+          <div class="contact-form-wrapper">
+            <form id="contact-form" class="contact-form" novalidate>
+              <div class="form-group"><label for="user_name">Full Name</label><input type="text" id="user_name" name="user_name" class="form-control" required placeholder="John Doe"><span class="error-msg" id="name-error">Please enter your name.</span></div>
+              <div class="form-group"><label for="user_email">Email Address</label><input type="email" id="user_email" name="user_email" class="form-control" required placeholder="john@example.com"><span class="error-msg" id="email-error">Please enter a valid email address.</span></div>
+              <div class="form-group"><label for="message">Message</label><textarea id="message" name="message" class="form-control" rows="5" required placeholder="How can I help you?"></textarea><span class="error-msg" id="msg-error">Please enter your message.</span></div>
+              <button type="submit" class="btn btn-primary btn-submit" id="submit-btn">
+                <span class="btn-text">Send Message</span>
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="btn-icon send-icon"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+                <svg class="spinner-icon hidden" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="2" x2="12" y2="6"></line><line x1="12" y1="18" x2="12" y2="22"></line><line x1="4.93" y1="4.93" x2="7.76" y2="7.76"></line><line x1="16.24" y1="16.24" x2="19.07" y2="19.07"></line><line x1="2" y1="12" x2="6" y2="12"></line><line x1="18" y1="12" x2="22" y2="12"></line><line x1="4.93" y1="19.07" x2="7.76" y2="16.24"></line><line x1="16.24" y1="7.76" x2="19.07" y2="4.93"></line></svg>
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============================================================
+       FOOTER — Sleek Redesigned Single-Page Footer
+       ============================================================ -->
+  <footer class="main-footer spa-footer">
+    <div class="container">
+      <!-- Top footer row -->
+      <div class="footer-top">
+        <a href="#home" class="footer-logo">
+          <span class="logo-accent">&lt;</span> Chellu Nagendra <span class="logo-accent">/&gt;</span>
+        </a>
+        <p class="footer-tagline">AI &amp; ML Engineer · Java Developer · Full Stack Learner</p>
+        <!-- Footer Nav Links -->
+        <nav class="footer-nav-inline" aria-label="Footer Navigation">
+          <a href="#home">Home</a>
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#projects">Projects</a>
+          <a href="#experience">Experience</a>
+          <a href="#resume">Resume</a>
+          <a href="#contact">Contact</a>
+        </nav>
+        <!-- Social Icons Row -->
+        <div class="footer-social-icons">
+          <a href="https://linkedin.com/in/nagendra-chellu" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" class="footer-social-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+          </a>
+          <a href="https://github.com/nagendra2726" target="_blank" rel="noopener noreferrer" aria-label="GitHub" class="footer-social-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path></svg>
+          </a>
+          <a href="https://leetcode.com" target="_blank" rel="noopener noreferrer" aria-label="LeetCode" class="footer-social-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13.483 0a1.374 1.374 0 0 0-.961.411L7.11 5.823a1.37 1.37 0 0 0-.012 1.937 1.37 1.37 0 0 0 1.937.012l5.412-5.412 8.136 8.136a1.37 1.37 0 0 0 1.937-.012 1.37 1.37 0 0 0 .012-1.937L14.444.411A1.374 1.374 0 0 0 13.483 0z" fill="currentColor"></path><path d="M2.243 8.107a1.37 1.37 0 0 0-1.937.012 1.37 1.37 0 0 0-.012 1.937l5.412 5.412-2.203 2.203a1.37 1.37 0 0 0 1.937.012 1.37 1.37 0 0 0 .012-1.937l2.203-2.203 2.451 2.451a1.37 1.37 0 0 0 1.937-.012 1.37 1.37 0 0 0 .012-1.937L9.655 11.59l2.766-2.766a1.37 1.37 0 0 0-1.937-.012 1.37 1.37 0 0 0-.012 1.937L7.697 13.52 2.243 8.107z" fill="currentColor"></path></svg>
+          </a>
+          <a href="mailto:nagendrachellu7@gmail.com" aria-label="Email" class="footer-social-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"></rect><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path></svg>
+          </a>
+        </div>
+      </div>
+      <!-- Bottom copyright bar -->
+      <div class="footer-bottom">
+        <p>&copy; 2026 Chellu Nagendra Vara Prasad. All Rights Reserved.</p>
+        <p class="footer-made-with">Made with <span class="footer-heart">&#9829;</span> &amp; passion for technology.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Toast Notifications -->
+  <div id="toast-container" class="toast-container" aria-live="polite"></div>
+
+  <!-- Back to Top Button -->
+  <button id="back-to-top" class="back-to-top-btn" aria-label="Back to top" title="Back to Top">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="18 15 12 9 6 15"></polyline></svg>
+  </button>
+
+  <!-- Custom Cursor Elements -->
+  <div class="cursor-dot" data-cursor-dot></div>
+  <div class="cursor-outline" data-cursor-outline></div>
+
+  <!-- Animation Libraries -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.1/vanilla-tilt.min.js"></script>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+  <!-- Main JS -->
+  <script src="script.js"></script>
+</body>
+
+</html>
